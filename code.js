@@ -1,0 +1,1 @@
+function calculate(m1,v01,m2,v02){const v=(m1*v01+m2*v02)/(m1+m2);return v;}
